@@ -1,0 +1,16 @@
+[config]
+name="GodotAppLovinAds"
+binary="GodotAppLovinAds.xcframework"
+initialization="godot_applovin_ads_init"
+deinitialization="godot_applovin_ads_deinit"
+
+[dependencies]
+linked=[]
+embedded=[]
+system=[]
+capabilities=[]
+files=[""]
+linker_flags=["-ObjC"]
+spm_packages=[{"url":"https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", "version":"13.6.4", "products":["AppLovinSDK"]}]
+
+[plist]
